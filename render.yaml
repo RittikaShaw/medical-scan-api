@@ -1,0 +1,11 @@
+
+services:
+  - type: web
+    name: medical-scan-api
+    runtime: image
+    plan: free
+    docker:
+      dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: "8000"

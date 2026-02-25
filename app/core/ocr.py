@@ -1,0 +1,1 @@
+# OCR module removed - application now uses Perplexity API
